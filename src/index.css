@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* optional: keep a small project-wide base style */
+@layer base {
+  body { @apply antialiased bg-white text-gray-900; }
+}
